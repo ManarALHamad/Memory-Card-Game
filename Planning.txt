@@ -1,0 +1,36 @@
+Pesudocode 
+📎Step 1: Create the array of colors for the cards.
+
+📎Step 2: shuffle colors randomly so and hide the cards 
+after giving the user time to memorize the card orders.
+
+📎Step 3: Start button is clicked timer begins user have
+20 seconds to match the cards with their colors.
+
+📎Step 4: if the user matches all the colors to their
+matched card wins from the first try.
+
+📎Step 5: if the user mismatch the first two cards loses 
+and the timer stops.
+
+📎Step 6: restarts the game.
+
+User Stories
+👤As a user I want to read simple game instructions so that I know how to play before starting.
+
+👤As a user I want to start the game by clicking a button so that I can start playing.
+
+👤As a user I want to memorize the card colors during the countdown.
+
+👤As a user I want the cards to flip over after the timer finishes.
+
+👤As a user I want to click on one card to reveal the color then click on the second one 
+to match them based on my memory of their positions.
+
+👤As a user I want both cards to be visible to me, and then I will flip the other two cards.
+
+👤As a user I want to win after matching all card pairs from the first try only.
+
+👤As a user I want to lose if I mismatched two cards.
+
+👤As a user I want to restart the game to play again.
